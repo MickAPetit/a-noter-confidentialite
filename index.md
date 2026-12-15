@@ -1,6 +1,6 @@
 # Politique de confidentialité de « À noter »
 
-Dernière mise à jour : 6 décembre 2026
+Dernière mise à jour : 15 décembre 2026
 
 « À noter » est une application de notes partagées. Cette page explique quelles informations l'application utilise et ce que vous pouvez faire à leur sujet.
 
@@ -18,13 +18,43 @@ Contact : anoter.app@gmail.com
 - **Votre compte** : votre adresse e-mail et votre mot de passe. Le mot de passe n'est jamais lisible par nous : il est géré de façon sécurisée par notre service d'hébergement.
 - **Votre nom d'affichage** (facultatif) : si vous en choisissez un dans les Réglages, il apparaît à la place de votre adresse e-mail dans la liste des personnes ayant accès à une note.
 - **Vos notes** : les titres, les emojis, les couleurs, les lignes des listes et les textes que vous écrivez.
+- **Vos notifications** (Android) : si vous acceptez les notifications, un identifiant technique de votre téléphone (« jeton de notification ») est enregistré avec votre compte ; si vous coupez les notifications d'une note, ce choix est aussi enregistré avec votre compte. Voir la section « Notifications » plus bas.
+- **Vos signalements** : si vous signalez une note depuis l'application, nous enregistrons le titre de la note, l'identifiant de la note, le motif que vous écrivez et votre identifiant de compte, uniquement pour examiner le signalement.
 - **Le partage** : quand vous partagez une note, la personne invitée voit son contenu et la liste des personnes qui y ont accès (nom d'affichage, ou adresse e-mail à défaut). L'administrateur de la note voit l'adresse e-mail des personnes qu'il a invitées.
+
+## Dates et auteur des modifications
+
+Pour chaque note, l'application affiche la date de création et la date de la dernière modification. Pour une note partagée, elle affiche aussi le nom de la dernière personne qui l'a modifiée (le nom d'affichage choisi dans les Réglages ou, à défaut, le début de son adresse e-mail). Cette information n'est visible que des personnes qui ont accès à la note.
+
+Lors de votre première arrivée dans l'application, celle-ci vous propose de choisir un nom d'affichage. C'est facultatif : vous pouvez refuser et le choisir ou le changer plus tard dans les Réglages.
 
 ## Les informations enregistrées sur votre appareil
 
-Vos choix d'apparence (Clair, Sombre ou Auto) et vos réglages de notifications sont enregistrés uniquement sur votre appareil.
+Vos choix d'apparence (Clair, Sombre ou Auto) et vos interrupteurs de notifications dans les Réglages sont enregistrés uniquement sur votre appareil.
 
 L'application affiche sa police de caractères (Nunito) en la téléchargeant depuis le service Google Fonts : Google peut donc recevoir l'adresse IP de votre appareil.
+
+## Rappels (facultatifs)
+
+L'application permet de programmer un rappel sur une note. Ce rappel est enregistré uniquement sur votre appareil : la date et l'heure choisies ne sont pas envoyées à nos serveurs et ne sont pas partagées avec les autres personnes qui ont accès à la note. La notification s'affiche à l'heure choisie, sur l'appareil où vous l'avez programmée.
+
+Un rappel est supprimé lorsque vous le désactivez, lorsque vous supprimez la note ou lorsque vous la quittez.
+
+## Notifications quand une note partagée est modifiée (Android, facultatives)
+
+Sur Android, l'application peut vous prévenir quand une autre personne modifie une note que vous partagez avec elle. Pour cela, l'application demande l'autorisation d'afficher des notifications (à votre première connexion) et enregistre, sur nos serveurs, un identifiant technique de votre téléphone (un « jeton de notification »). Cet identifiant sert uniquement à envoyer ces notifications ; il est supprimé quand vous vous déconnectez ou quand vous supprimez votre compte.
+
+La notification contient le titre de la note et le nom de la personne qui l'a modifiée (nom d'affichage choisi dans les Réglages ou, à défaut, le début de son adresse e-mail). Elle ne contient pas le texte de la note. Elle est transmise par le service de notifications de Google (Firebase Cloud Messaging), qui traite l'identifiant technique de votre téléphone pour l'acheminer.
+
+Vous pouvez couper les notifications d'une note précise (menu de la note : « Couper les notifications »), ou les refuser dans les réglages de votre téléphone ; l'application continue alors de fonctionner normalement. Vous ne recevez pas de notification pour vos propres modifications.
+
+## Dictée vocale (facultative)
+
+L'application propose un bouton micro pour dicter du texte. L'application ne demande l'autorisation d'utiliser le micro de votre appareil que lorsque vous touchez ce bouton pour la première fois.
+
+La voix est transformée en texte par le service de reconnaissance vocale de votre appareil (sur Android, celui fourni par Google ; sur le web, celui de votre navigateur). « À noter » n'enregistre pas votre voix, ne conserve aucun fichier audio et ne l'envoie pas à ses propres serveurs : seul le texte obtenu est inséré dans votre note, puis enregistré comme le reste de la note. Le traitement de la voix par le service de reconnaissance de votre appareil ou de votre navigateur relève des règles de son éditeur (par exemple Google).
+
+Vous pouvez refuser ou retirer l'autorisation du micro à tout moment dans les réglages de votre appareil : l'application continue alors de fonctionner normalement, sans la dictée.
 
 ## À quoi servent ces informations
 
@@ -38,7 +68,7 @@ Uniquement à faire fonctionner l'application : vous connecter, afficher vos not
 
 ## Où sont conservées vos informations
 
-Vos informations sont hébergées chez Supabase, notre prestataire d'hébergement de base de données, sur des serveurs situés en Europe. L'envoi des e-mails de confirmation de compte est assuré par ce même service.
+Vos informations sont hébergées chez Supabase, notre prestataire d'hébergement de base de données, sur des serveurs situés en Europe. L'envoi des e-mails de confirmation de compte est assuré par ce même service. Les notifications sur Android passent par le service Firebase Cloud Messaging de Google (voir la section « Notifications »).
 
 Comme tout service en ligne, notre hébergeur peut conserver des journaux techniques (par exemple l'adresse IP et la date des connexions) à des fins de sécurité.
 
@@ -48,7 +78,7 @@ Vos informations sont conservées tant que votre compte existe.
 
 ## Supprimer votre compte
 
-Vous pouvez supprimer votre compte à tout moment depuis l'application : Réglages, puis « Supprimer mon compte ». Sont alors supprimés définitivement : votre compte, votre profil, les notes dont vous êtes l'administrateur (y compris pour les personnes avec qui vous les partagez) et vos accès aux notes des autres.
+Vous pouvez supprimer votre compte à tout moment depuis l'application : Réglages, puis « Supprimer mon compte ». Sont alors supprimés définitivement : votre compte, votre profil, les notes dont vous êtes l'administrateur (y compris pour les personnes avec qui vous les partagez), vos accès aux notes des autres, l'identifiant de notification de votre téléphone, vos choix de notifications par note et les signalements que vous avez envoyés.
 
 ## Supprimer votre compte sans utiliser l'application
 

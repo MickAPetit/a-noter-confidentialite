@@ -15,10 +15,13 @@ Contact : anoter.app@gmail.com
 - votre compte (adresse e-mail et mot de passe) ;
 - votre profil et votre nom d'affichage ;
 - les notes dont vous êtes l'administrateur, avec leurs lignes et leurs textes, y compris pour les personnes avec qui vous les partagez ;
-- vos accès aux notes des autres personnes.
+- vos accès aux notes des autres personnes ;
+- l'identifiant de notification de votre téléphone et vos choix de notifications par note ;
+- les signalements que vous avez envoyés.
 
 ## Ce qui est conservé
 
+- Les signalements que d'autres personnes ont faits au sujet de vos notes (titre de la note et motif) sont conservés pour être examinés.
 - Les modifications que vous avez faites dans les notes d'autres personnes restent dans ces notes, car elles appartiennent à leur administrateur. Elles ne sont plus associées à votre compte.
 - Comme tout service en ligne, notre hébergeur (Supabase) peut conserver des journaux techniques (par exemple l'adresse IP et la date des connexions) pendant une durée limitée, à des fins de sécurité.
 
