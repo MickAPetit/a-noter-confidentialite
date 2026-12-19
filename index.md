@@ -1,6 +1,6 @@
 # Politique de confidentialité de « À noter »
 
-Dernière mise à jour : 15 décembre 2026
+Dernière mise à jour : 19 décembre 2026
 
 « À noter » est une application de notes partagées. Cette page explique quelles informations l'application utilise et ce que vous pouvez faire à leur sujet.
 
@@ -56,6 +56,10 @@ La voix est transformée en texte par le service de reconnaissance vocale de vot
 
 Vous pouvez refuser ou retirer l'autorisation du micro à tout moment dans les réglages de votre appareil : l'application continue alors de fonctionner normalement, sans la dictée.
 
+## Suppression des notes (corbeille)
+
+Lorsque vous supprimez une note, elle est d'abord placée dans la corbeille de l'application, où elle est conservée 30 jours. Vous pouvez la restaurer ou la supprimer définitivement à tout moment pendant cette période. Passé ce délai, elle est supprimée définitivement et automatiquement de nos serveurs. Si la note était partagée, les personnes invitées ne la voient plus tant qu'elle est dans la corbeille. Si vous supprimez votre compte, toutes vos notes, y compris celles de la corbeille, sont supprimées immédiatement.
+
 ## À quoi servent ces informations
 
 Uniquement à faire fonctionner l'application : vous connecter, afficher vos notes, les partager avec les personnes de votre choix et vous permettre de les modifier.
@@ -74,7 +78,7 @@ Comme tout service en ligne, notre hébergeur peut conserver des journaux techni
 
 ## Combien de temps
 
-Vos informations sont conservées tant que votre compte existe.
+Vos informations sont conservées tant que votre compte existe. Les notes que vous supprimez restent 30 jours dans la corbeille avant d'être effacées définitivement.
 
 ## Supprimer votre compte
 
