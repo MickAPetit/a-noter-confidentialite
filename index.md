@@ -1,6 +1,6 @@
 # Politique de confidentialité de « À noter »
 
-Dernière mise à jour : 19 décembre 2026
+Dernière mise à jour : 20 décembre 2026
 
 « À noter » est une application de notes partagées. Cette page explique quelles informations l'application utilise et ce que vous pouvez faire à leur sujet.
 
@@ -21,6 +21,7 @@ Contact : anoter.app@gmail.com
 - **Vos notifications** (Android) : si vous acceptez les notifications, un identifiant technique de votre téléphone (« jeton de notification ») est enregistré avec votre compte ; si vous coupez les notifications d'une note, ce choix est aussi enregistré avec votre compte. Voir la section « Notifications » plus bas.
 - **Vos signalements** : si vous signalez une note depuis l'application, nous enregistrons le titre de la note, l'identifiant de la note, le motif que vous écrivez et votre identifiant de compte, uniquement pour examiner le signalement.
 - **Le partage** : quand vous partagez une note, la personne invitée voit son contenu et la liste des personnes qui y ont accès (nom d'affichage, ou adresse e-mail à défaut). L'administrateur de la note voit l'adresse e-mail des personnes qu'il a invitées.
+- **Vos codes cadeau** : si vous saisissez un code cadeau dans les Réglages, nous enregistrons que ce code a été utilisé (par quel compte et à quelle date) ainsi que le cadeau débloqué sur votre compte. Voir la section « Codes cadeau » plus bas.
 
 ## Dates et auteur des modifications
 
@@ -30,9 +31,9 @@ Lors de votre première arrivée dans l'application, celle-ci vous propose de ch
 
 ## Les informations enregistrées sur votre appareil
 
-Vos choix d'apparence (Clair, Sombre ou Auto) et vos interrupteurs de notifications dans les Réglages sont enregistrés uniquement sur votre appareil.
+Vos choix d'apparence (Clair, Sombre ou Auto), de palette de couleurs, de police de caractères et de forme des cases à cocher, ainsi que vos interrupteurs de notifications dans les Réglages, sont enregistrés uniquement sur votre appareil.
 
-L'application affiche sa police de caractères (Nunito) en la téléchargeant depuis le service Google Fonts : Google peut donc recevoir l'adresse IP de votre appareil.
+Les polices de caractères utilisées par l'application sont incluses dans l'application : elle ne les télécharge pas depuis un service externe.
 
 ## Rappels (facultatifs)
 
@@ -55,6 +56,12 @@ L'application propose un bouton micro pour dicter du texte. L'application ne dem
 La voix est transformée en texte par le service de reconnaissance vocale de votre appareil (sur Android, celui fourni par Google ; sur le web, celui de votre navigateur). « À noter » n'enregistre pas votre voix, ne conserve aucun fichier audio et ne l'envoie pas à ses propres serveurs : seul le texte obtenu est inséré dans votre note, puis enregistré comme le reste de la note. Le traitement de la voix par le service de reconnaissance de votre appareil ou de votre navigateur relève des règles de son éditeur (par exemple Google).
 
 Vous pouvez refuser ou retirer l'autorisation du micro à tout moment dans les réglages de votre appareil : l'application continue alors de fonctionner normalement, sans la dictée.
+
+## Codes cadeau (facultatifs)
+
+Certaines personnes reçoivent un code cadeau (par exemple les personnes qui ont testé l'application). Si vous saisissez un code dans les Réglages, il est vérifié sur nos serveurs. Nous enregistrons alors que ce code a été utilisé, l'identifiant de votre compte, la date d'utilisation et le cadeau débloqué sur votre compte (par exemple des palettes de couleurs supplémentaires). Ces informations servent uniquement à vérifier qu'un code n'est utilisé qu'une seule fois et à débloquer le cadeau sur votre compte.
+
+Quand vous supprimez votre compte, le cadeau débloqué sur votre compte est supprimé, et le lien entre votre compte et le code utilisé est effacé.
 
 ## Suppression des notes (corbeille)
 
@@ -82,7 +89,7 @@ Vos informations sont conservées tant que votre compte existe. Les notes que vo
 
 ## Supprimer votre compte
 
-Vous pouvez supprimer votre compte à tout moment depuis l'application : Réglages, puis « Supprimer mon compte ». Sont alors supprimés définitivement : votre compte, votre profil, les notes dont vous êtes l'administrateur (y compris pour les personnes avec qui vous les partagez), vos accès aux notes des autres, l'identifiant de notification de votre téléphone, vos choix de notifications par note et les signalements que vous avez envoyés.
+Vous pouvez supprimer votre compte à tout moment depuis l'application : Réglages, puis « Supprimer mon compte ». Sont alors supprimés définitivement : votre compte, votre profil, les notes dont vous êtes l'administrateur (y compris pour les personnes avec qui vous les partagez), vos accès aux notes des autres, l'identifiant de notification de votre téléphone, vos choix de notifications par note, les signalements que vous avez envoyés et le cadeau débloqué par un code cadeau (le lien entre votre compte et le code utilisé est effacé).
 
 ## Supprimer votre compte sans utiliser l'application
 
