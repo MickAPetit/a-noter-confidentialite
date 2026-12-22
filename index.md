@@ -1,6 +1,6 @@
 # Politique de confidentialité de « À noter »
 
-Dernière mise à jour : 20 décembre 2026
+Dernière mise à jour : 22 décembre 2026
 
 « À noter » est une application de notes partagées. Cette page explique quelles informations l'application utilise et ce que vous pouvez faire à leur sujet.
 
@@ -32,6 +32,8 @@ Lors de votre première arrivée dans l'application, celle-ci vous propose de ch
 ## Les informations enregistrées sur votre appareil
 
 Vos choix d'apparence (Clair, Sombre ou Auto), de palette de couleurs, de police de caractères et de forme des cases à cocher, ainsi que vos interrupteurs de notifications dans les Réglages, sont enregistrés uniquement sur votre appareil.
+
+Quand vous invitez une personne à partager une note, son adresse e-mail est aussi mémorisée sur votre appareil (20 adresses au maximum, séparément pour chaque compte), pour vous éviter de la retaper et vous la proposer sous « Personnes déjà invitées ». Cette liste reste uniquement sur votre appareil : elle n'est pas envoyée à nos serveurs pour cet usage. Vous pouvez retirer une adresse de la liste à tout moment avec la croix qui s'y trouve ; la liste disparaît aussi si vous désinstallez l'application.
 
 Les polices de caractères utilisées par l'application sont incluses dans l'application : elle ne les télécharge pas depuis un service externe.
 
